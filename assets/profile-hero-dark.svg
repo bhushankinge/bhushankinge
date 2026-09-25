@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Bhushan Kinge — AI systems builder</title>
+  <desc id="desc">An editorial decision console showing unstructured text flowing through a typed model into measured decisions.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2F4159" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#72B7E1"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="#0D1624"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <g filter="url(#shadow)">
+    <rect x="34" y="32" width="1132" height="356" rx="18" fill="#142033" stroke="#354963"/>
+  </g>
+
+  <path d="M62 78H1138" stroke="#354963"/>
+  <circle cx="68" cy="56" r="5" fill="#F08070"/>
+  <circle cx="86" cy="56" r="5" fill="#E2B34B"/>
+  <circle cx="104" cy="56" r="5" fill="#61B48B"/>
+  <text x="1118" y="61" text-anchor="end" fill="#95A6BA" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.8">PROFILE / AI SYSTEMS</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="72" y="138" fill="#72B7E1" font-size="13" font-weight="700" letter-spacing="2.4">BHUSHAN KINGE</text>
+    <text x="68" y="196" fill="#F1F5F9" font-size="48" font-weight="800" letter-spacing="-2">From messy text</text>
+    <text x="68" y="246" fill="#F1F5F9" font-size="48" font-weight="800" letter-spacing="-2">to measured decisions.</text>
+    <text x="72" y="286" fill="#A7B6C8" font-size="15">structured outputs · calibrated confidence · efficient inference</text>
+  </g>
+
+  <g transform="translate(69 323)">
+    <rect width="93" height="30" rx="15" fill="#1D3147" stroke="#41617F"/>
+    <circle cx="17" cy="15" r="4" fill="#72B7E1"/>
+    <text x="30" y="20" fill="#D7E3EF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">LOS ANGELES</text>
+    <rect x="107" width="67" height="30" rx="15" fill="#3A2529" stroke="#70454A"/>
+    <circle cx="124" cy="15" r="4" fill="#F08070"/>
+    <text x="137" y="20" fill="#D7E3EF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">USC</text>
+  </g>
+
+  <g transform="translate(735 111)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="0" y="0" fill="#95A6BA" font-size="11" letter-spacing="1.5">DECISION TRACE</text>
+    <rect x="0" y="22" width="122" height="166" rx="12" fill="#101A29" stroke="#354963"/>
+    <text x="14" y="45" fill="#95A6BA" font-size="9" letter-spacing="1">INPUT</text>
+    <rect x="14" y="61" width="76" height="6" rx="3" fill="#60738A"/>
+    <rect x="14" y="75" width="93" height="6" rx="3" fill="#354963"/>
+    <rect x="14" y="89" width="62" height="6" rx="3" fill="#60738A"/>
+    <rect x="14" y="112" width="94" height="42" rx="7" fill="#1D3147"/>
+    <text x="24" y="130" fill="#72B7E1" font-size="9">unstructured</text>
+    <text x="24" y="143" fill="#72B7E1" font-size="9">real-world text</text>
+    <circle cx="61" cy="176" r="4" fill="#F08070"/>
+
+    <path d="M130 105H167" stroke="#72B7E1" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="176" y="50" width="108" height="110" rx="16" fill="#EDF4FA"/>
+    <circle cx="230" cy="93" r="24" fill="none" stroke="#2878B5" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="230" cy="93" r="9" fill="#E56B5D"/>
+    <text x="230" y="137" text-anchor="middle" fill="#17243A" font-size="10" font-weight="700">TYPED MODEL</text>
+    <path d="M292 105H329" stroke="#72B7E1" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="338" y="22" width="126" height="166" rx="12" fill="#101A29" stroke="#354963"/>
+    <text x="352" y="45" fill="#95A6BA" font-size="9" letter-spacing="1">MEASURE</text>
+    <text x="352" y="72" fill="#F1F5F9" font-size="11" font-weight="700">DECISION</text>
+    <rect x="352" y="86" width="96" height="8" rx="4" fill="#354963"/>
+    <rect x="352" y="86" width="78" height="8" rx="4" fill="#72B7E1"/>
+    <text x="352" y="119" fill="#95A6BA" font-size="9">CONFIDENCE</text>
+    <text x="448" y="119" text-anchor="end" fill="#F08070" font-size="11" font-weight="700">0.94</text>
+    <path d="M352 149L372 136L391 141L412 121L432 128L448 107" fill="none" stroke="#61B48B" stroke-width="2"/>
+    <circle cx="448" cy="107" r="4" fill="#61B48B"/>
+    <text x="352" y="174" fill="#95A6BA" font-size="9">ACCURACY · LATENCY · COST</text>
+  </g>
+
+  <path d="M699 103V355" stroke="#354963" stroke-dasharray="3 6"/>
+</svg>
